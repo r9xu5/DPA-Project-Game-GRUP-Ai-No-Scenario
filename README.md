@@ -1,6 +1,7 @@
 # DPA-Project-Game-GRUP-Ai-No-Scenario
 
 Judul Proyek: Visual Novel
+
 Deskripsi Singkat:
 
 Game visual novel interaktif berbasis teks (text-based visual novel) yang dikembangkan menggunakan bahasa pemrograman C++. Mengambil latar hari pertama di lingkungan SMA, game ini mengajak pemain untuk bernostalgia dan merasakan kembali momen-momen mendebarkan saat pertama kali masuk sekolah, di mana setiap keputusan kecil dapat mengubah alur cerita.
