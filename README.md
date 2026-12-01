@@ -4,7 +4,7 @@ Judul Proyek: Visual Novel
 
 Deskripsi Singkat:
 
-Game visual novel interaktif berbasis teks (text-based visual novel) yang dikembangkan menggunakan bahasa pemrograman C++. Mengambil latar hari pertama di lingkungan SMA, game ini mengajak pemain untuk bernostalgia dan merasakan kembali momen-momen mendebarkan saat pertama kali masuk sekolah, di mana setiap keputusan kecil dapat mengubah alur cerita.
+Game visual novel interaktif berbasis teks (text-based visual novel) yang dikembangkan menggunakan bahasa pemrograman C++. Mengambil latar hari pertama di lingkungan Munsa High School.
 
 Fitur Utama:
 Sistem Percabangan Cerita (Branching Narrative):
